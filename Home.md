@@ -1,1 +1,1 @@
-![](https://elektrokod.blogspot.com/2020/10/space-2076-windows-forms-oyunu.html)
+![](https://1.bp.blogspot.com/-2H2JzioYV8Y/X7GlPa5a2WI/AAAAAAAAG1M/uQNsHVDFEHcRRwXyyR4l6MjfUbaAaEAVgCLcBGAsYHQ/w640-h533/1234.jpg)
